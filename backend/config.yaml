@@ -1,0 +1,11 @@
+kafka:
+  bootstrap_servers: "pkc-921jm.us-east-2.aws.confluent.cloud:9092"
+  api_key: "5Q3IO67SM2MOV5MB"
+  api_secret: "cfltEd1i3DmQpBN7niBmHL2QYD+QrBOyWPfF1oUkqbhd51sDS4Mtl089B3EpBSZA"
+  schema_registry_url: "https://psrc-19262jq.us-east-2.aws.confluent.cloud"
+  schema_registry_api_key: "AZHFMSCHIUKEQQUS"
+  schema_registry_api_secret: "cfltGP3GTyOcAO73GfXLcD9NvvYqcDzqP55ftb4IcXW5qx1J+8/bY3YjfdCv7wxg"
+  topics:
+    stock_ticks: "stock_ticks"
+    stock_analytics: "stock_analytics"
+  consumer_group: "stockpulse-consumer"
